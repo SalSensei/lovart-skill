@@ -263,6 +263,7 @@ Available models:
 | VIDEO | `generate_video_wan_v3_prime` | Wan 3.0 Prime | ⭐ Premium |
 | VIDEO | `generate_video_minimax_h3` | MiniMax H3 | ⭐ Premium |
 | VIDEO | `generate_video_minimax_h3_max` | MiniMax H3 Max | ⭐ Premium |
+| VIDEO | `generate_video_kling_v4_5` | Kling 4.5 Preview | ⭐ Premium |
 | VIDEO | `generate_video_kling_v4` | Kling 4.0 | ⭐ Premium |
 | VIDEO | `generate_video_kling_v4_flash` | Kling 4.0 Flash | ⭐ Premium |
 | VIDEO | `generate_video_kling_v3` | Kling 3.0 | ⭐ Premium |
