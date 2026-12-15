@@ -257,6 +257,7 @@ Available models:
 | VIDEO | `generate_video_seedance_v2_0_fast` | Seedance 2.0 Fast | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_0_mini` | Seedance 2.0 Mini | ⭐ Premium |
 | VIDEO | `generate_video_x` | MAGI-2 | ⭐ Premium |
+| VIDEO | `generate_video_pixverse_v7` | Pixverse v7 | ⭐ Premium |
 | VIDEO | `generate_video_wan_v4` | HappyWan | ⭐ Premium |
 | VIDEO | `generate_video_wan_v4_prime` | HappyWan-Prime | ⭐ Premium |
 | VIDEO | `generate_video_wan_v3` | Wan 3.0 | ⭐ Premium |
