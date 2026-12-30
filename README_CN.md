@@ -243,6 +243,7 @@ python3 scripts/agent_skill.py chat --prompt "把这几个角色放进同一个�
 | 视频 | `generate_video_seedance_v2_0` | Seedance 2.0 | ⭐ |
 | 视频 | `generate_video_seedance_v2_0_fast` | Seedance 2.0 Fast | ⭐ |
 | 视频 | `generate_video_seedance_v2_0_mini` | Seedance 2.0 Mini | ⭐ |
+| 视频 | `generate_video_magi_2_5` | MAGI-2.5 | ⭐ |
 | 视频 | `generate_video_x` | MAGI-2 | ⭐ |
 | 视频 | `generate_video_pixverse_v7` | Pixverse v7 | ⭐ |
 | 视频 | `generate_video_wan_v4` | HappyWan | ⭐ |

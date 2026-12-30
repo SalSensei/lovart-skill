@@ -466,6 +466,7 @@ Available models for `--prefer-models`:
 | `generate_video_seedance_v2_0` | Seedance 2.0 |
 | `generate_video_seedance_v2_0_fast` | Seedance 2.0 Fast |
 | `generate_video_seedance_v2_0_mini` | Seedance 2.0 Mini |
+| `generate_video_magi_2_5` | MAGI-2.5 |
 | `generate_video_x` | MAGI-2 |
 | `generate_video_pixverse_v7` | Pixverse v7 |
 | `generate_video_wan_v4` | HappyWan |
